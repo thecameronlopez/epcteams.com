@@ -18,11 +18,11 @@ class Config:
     SESSION_COOKIE_SECURE = FLASK_ENV == "production"   # only secure cookies in prod
     SESSION_COOKIE_HTTPONLY = True
     SESSION_USE_SIGNER = True
-    SESSION_KEY_PREFIX = "blu:"
+    SESSION_KEY_PREFIX = "epc:"
     PERMANENT_SESSION_LIFETIME = timedelta(days=7)
     
     if FLASK_ENV == "production":
-        CORS_ORIGINS = ["https://blutape.net"]
+        CORS_ORIGINS = ["https://epcteams.com"]
     else:
         CORS_ORIGINS = ["http://localhost:5173"]  # vite dev server
     CORS_SUPPORTS_CREDENTIALS = True
